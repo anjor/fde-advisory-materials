@@ -372,3 +372,4 @@ For the philosophy and reasoning behind these practices:
 - [The Unreasonable Effectiveness of Hiring Assholes](https://anjor.xyz/writing/2025/11/13/the-unreasonable-effectiveness-of-hiring-assholes/) - Separating conviction from toxicity in candidates.
 - [The Database Selection Trap](https://anjor.xyz/writing/2025/07/05/the-database-selection-trap-why-your-technical-interviews-might-be-testing-the-wrong-things/) - Common interview anti-patterns to avoid.
 - [Criticality and Engagement](https://anjor.xyz/writing/2024/12/17/criticality-and-engagement/) - The two must-have traits in any hire.
+- [How to Hire a Forward Deployed Engineer: Scope, Trial and Handover](https://rohitraj.tech/notes/forward-deployed-engineer-hiring-process-2026) - The contractor-side view: a paid work sample and written acceptance criteria for pilot or fractional FDE engagements.
